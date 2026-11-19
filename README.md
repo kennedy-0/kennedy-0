@@ -21,6 +21,8 @@
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,python,java,c,arduino,raspberrypi,linux,git,github,vscode" />
+
+<img src="https://streak-stats.demolab.com?user=kennedy-0&theme=dark" />
 </p>
 
 ---
