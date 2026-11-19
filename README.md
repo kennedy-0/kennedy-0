@@ -22,7 +22,7 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,python,java,c,arduino,raspberrypi,linux,git,github,vscode" />
 
-<img src="https://streak-stats.demolab.com?user=kennedy-0&theme=dark" />
+
 </p>
 
 ---
@@ -30,7 +30,7 @@
 ### 🔥 My Stats
 
 <p align="center">
-  <img width="100%" src="https://streak-stats.demolab.com?user=kennedy-0&theme=dark&hide_border=false&background=0D1117&border=30363D&ring=FF8C00&fire=FF8C00&currStreakLabel=FF8C00" />
+<img src="https://streak-stats.demolab.com?user=kennedy-0&theme=dark" />  
 </p>
 
 ---
